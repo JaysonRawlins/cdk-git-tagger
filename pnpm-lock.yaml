@@ -64,19 +64,19 @@ importers:
         version: 16.0.0
       jsii:
         specifier: ~5.9.0
-        version: 5.9.60
+        version: 5.9.62
       jsii-diff:
         specifier: ^1.127.0
         version: 1.143.0
       jsii-docgen:
         specifier: ^10.5.0
-        version: 10.12.9(jsii-rosetta@5.9.75)
+        version: 10.13.6(jsii-rosetta@5.9.77)
       jsii-pacmak:
         specifier: ^1.127.0
-        version: 1.143.0(jsii-rosetta@5.9.75)
+        version: 1.143.0(jsii-rosetta@5.9.77)
       jsii-rosetta:
         specifier: ~5.9.0
-        version: 5.9.75
+        version: 5.9.77
       projen:
         specifier: 0.99.52
         version: 0.99.52(constructs@10.0.5)
@@ -447,16 +447,8 @@ packages:
   '@jridgewell/trace-mapping@0.3.9':
     resolution: {integrity: sha512-3Belt6tdc8bPgAtbcmdtNJlirVoTmEb5e2gC94PnkwEW9jI6CAHUeoG85tjWP5WquqfavoMtMwiG4P926ZKKuQ==}
 
-  '@jsii/check-node@1.142.0':
-    resolution: {integrity: sha512-viMnVpg4vfa22vYawtQqjkuOsLa5eYRpKfs1aTxBE7/WsXLCfvqCX0XNgi27NmIHUtUzXUpzzS+gmY1731h1tQ==}
-    engines: {node: '>= 14.17.0'}
-
   '@jsii/check-node@1.143.0':
     resolution: {integrity: sha512-4BawLEyDtjSteM7PRamldWBpLv6yJ1hW6JTBSFMN1Z2fcE2UbN19r+UQ6IvpIRlYapiI1ILYUGhIK39YvqE04Q==}
-    engines: {node: '>= 14.17.0'}
-
-  '@jsii/spec@1.142.0':
-    resolution: {integrity: sha512-6AX6EpAMn7YNWwKr0c19LShxFnSXokhMaOZedkHxAEkoY12Rs1XkZLFgHoag7HdFQ3k8EPsQ4b2iyX24LEXtZg==}
     engines: {node: '>= 14.17.0'}
 
   '@jsii/spec@1.143.0':
@@ -2116,8 +2108,8 @@ packages:
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-docgen@10.12.9:
-    resolution: {integrity: sha512-6KE1MsVu8Mq3UUimGqmpED6t+pmG5XOXpjdUldEdFS9w7zqSoAb0snJUliNoSKHLm+NF1DoP2ZNL5JyXfvRIFg==}
+  jsii-docgen@10.13.6:
+    resolution: {integrity: sha512-0Qe7mnbkD7wp4kxzqMeWZ/a5pzuf73YMgctmB3EobQH5J1HlQLc4G/SQGDiQBfVpDVZDfHMTRvwC0Ty1YpElIw==}
     hasBin: true
     peerDependencies:
       jsii-rosetta: ^1.85.0 || ~5.0.14 || ~5.1.2 || ~5.2.0 || ~5.3.0 || ~5.4.0 || ~5.5.0 || ~5.6.0 || ~5.7.0 || ~5.8.0 || ~5.9.1 || ~6.0.0
@@ -2129,23 +2121,18 @@ packages:
     peerDependencies:
       jsii-rosetta: '>=5.9.0'
 
-  jsii-reflect@1.142.0:
-    resolution: {integrity: sha512-bMC1hT6mlkiJEheFF8Yt9KT2N9ZmP1+t8XwluAvOBUgvwrGvVei8GkgenwEsuMr7rf9X69xWTJbxiocrWNqvLg==}
-    engines: {node: '>= 14.17.0'}
-    hasBin: true
-
   jsii-reflect@1.143.0:
     resolution: {integrity: sha512-lN+m5cRFzxF4TYJp2XS6qHRtDal6PMO/+aEojcg2y97Q128ynbNQfri/zO9CWFp/m0sm+XkRqQbTsdZVPBiMNg==}
     engines: {node: '>= 14.17.0'}
     hasBin: true
 
-  jsii-rosetta@5.9.75:
-    resolution: {integrity: sha512-A2mn5HaZXNKlwi6d3IQrPeZOJPyX9ubINGagfwcAiSiC5SJzWCq5dh/2L5+Y4488Sht2cytLbnDNqmaE9o7yKw==}
-    engines: {node: '>= 20.16.0'}
+  jsii-rosetta@5.9.77:
+    resolution: {integrity: sha512-h2spZDqcwRs46EMaB/1pWjPZK3J9eAWLMNeJEHG3uOSIpImHkQPzhe1qwSCwMMZLz0S1XqGcdJDa+hek2Ndkyg==}
+    engines: {node: '>= 22.13.0'}
     hasBin: true
 
-  jsii@5.9.60:
-    resolution: {integrity: sha512-uXYQXYvdXa3TFpzKZ1sofwravWvsmiLtUhHkAHkHXCPCDy5U6onvrQd2GBXXbJb8ACvxZ2x6EIq8wcTaI5rQ9A==}
+  jsii@5.9.62:
+    resolution: {integrity: sha512-mpOv9kry2xKtVzc/29giVN2W1uTNo82XJ74sSmsJKHveUD4n3CbEEwZIP32ugznjr7B8Zdlz9yf5wFqhaJOB5g==}
     engines: {node: '>= 20.16.0'}
     hasBin: true
 
@@ -2409,10 +2396,6 @@ packages:
   onetime@5.1.2:
     resolution: {integrity: sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg==}
     engines: {node: '>=6'}
-
-  oo-ascii-tree@1.142.0:
-    resolution: {integrity: sha512-mqJyNnR309W4oc14hdXaHQcNufxtYDT9roR3e6DdW/bVpb3t7LZUmJPxFkMK/IWGTbCF3GWyfv+igY5BWxNN3Q==}
-    engines: {node: '>= 14.17.0'}
 
   oo-ascii-tree@1.143.0:
     resolution: {integrity: sha512-tMgHaPcFgtJbfStU9qNgvch8DjYs5+V7gO0VGrtwRZPpaQe7l/wd87rGBXjm3+gEEQ5mT24aVAdvKyQg/IjWdQ==}
@@ -3653,17 +3636,10 @@ snapshots:
       '@jridgewell/resolve-uri': 3.1.2
       '@jridgewell/sourcemap-codec': 1.5.5
 
-  '@jsii/check-node@1.142.0':
-    dependencies:
-      chalk: 4.1.2
-      semver: 7.8.6
-
   '@jsii/check-node@1.143.0':
     dependencies:
       chalk: 4.1.2
       semver: 7.8.6
-
-  '@jsii/spec@1.142.0': {}
 
   '@jsii/spec@1.143.0': {}
 
@@ -5666,19 +5642,19 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii-docgen@10.12.9(jsii-rosetta@5.9.75):
+  jsii-docgen@10.13.6(jsii-rosetta@5.9.77):
     dependencies:
-      '@jsii/spec': 1.142.0
+      '@jsii/spec': 1.143.0
       case: 1.6.3
       fast-glob: 3.3.3
       fs-extra: 10.1.0
-      jsii-reflect: 1.142.0
-      jsii-rosetta: 5.9.75
+      jsii-reflect: 1.143.0
+      jsii-rosetta: 5.9.77
       json-stream-stringify: 3.1.7
       semver: 7.8.6
       yargs: 16.2.2
 
-  jsii-pacmak@1.143.0(jsii-rosetta@5.9.75):
+  jsii-pacmak@1.143.0(jsii-rosetta@5.9.77):
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5688,19 +5664,10 @@ snapshots:
       escape-string-regexp: 4.0.0
       fs-extra: 10.1.0
       jsii-reflect: 1.143.0
-      jsii-rosetta: 5.9.75
+      jsii-rosetta: 5.9.77
       semver: 7.8.6
       spdx-license-list: 6.12.0
       xmlbuilder: 15.1.1
-      yargs: 17.7.3
-
-  jsii-reflect@1.142.0:
-    dependencies:
-      '@jsii/check-node': 1.142.0
-      '@jsii/spec': 1.142.0
-      chalk: 4.1.2
-      fs-extra: 10.1.0
-      oo-ascii-tree: 1.142.0
       yargs: 17.7.3
 
   jsii-reflect@1.143.0:
@@ -5712,7 +5679,7 @@ snapshots:
       oo-ascii-tree: 1.143.0
       yargs: 17.7.3
 
-  jsii-rosetta@5.9.75:
+  jsii-rosetta@5.9.77:
     dependencies:
       '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
@@ -5720,7 +5687,7 @@ snapshots:
       chalk: 4.1.2
       commonmark: 0.31.2
       fast-glob: 3.3.3
-      jsii: 5.9.60
+      jsii: 5.9.62
       semver: 7.8.6
       semver-intersect: 1.5.0
       stream-json: 3.9.0
@@ -5730,9 +5697,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  jsii@5.9.60:
+  jsii@5.9.62:
     dependencies:
-      '@jsii/check-node': 1.142.0
+      '@jsii/check-node': 1.143.0
       '@jsii/spec': 1.143.0
       case: 1.6.3
       chalk: 4.1.2
@@ -6005,8 +5972,6 @@ snapshots:
   onetime@5.1.2:
     dependencies:
       mimic-fn: 2.1.0
-
-  oo-ascii-tree@1.142.0: {}
 
   oo-ascii-tree@1.143.0: {}
 
